@@ -19,3 +19,6 @@ Artwork identifies career experience; no endorsement is implied. Colors and prop
 Hero and venue photos sourced from https://uclabruins.com/facilities?id=1 (Rose Bowl, Pauley Pavilion, Drake Stadium, Spieker Aquatics Center). Venue cards link to official profiles. Images are illustrative, not claims that Rick managed the pictured events. Scope metrics and responsibilities remain sourced to the selected résumé. Brand-standard emphasis reflects Rick's description of his DFO responsibility.
 
 Added John Wooden Center, Easton Stadium, and Jackie Robinson Stadium photos from the same official UCLA facilities source. Venue inclusion confirmed by Rick. Descriptions use his résumé’s event-operations scope; Wooden Center remains general because specific event types were not supplied. All venue cards are non-linked.
+
+## User-supplied career settings
+Wasserman Football Center sunset, meeting room, and weight room images and Northern Colorado field photograph supplied by Rick on December 21, 2026, copied from his Desktop screenshots (10.48.11, 10.48.41, 10.49.27, 10.55.26). These illustrate the settings, not a claim about the date of a photographed event.
