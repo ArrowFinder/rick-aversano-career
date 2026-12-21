@@ -7,3 +7,10 @@ Artwork identifies career experience; no endorsement is implied. Colors and prop
 - CSC: https://csc-usa.com/assets/img/CSC-Footer-logo.png
 - Rose Bowl Stadium: https://rosebowlstadium.com/_nuxt/img/rose-bowl-logo-white.2df5cc5.svg
 - AMGI: navigation logo SVG from https://www.amgistudios.com/ (presentation classes removed; paths unchanged).
+
+## AMGI media update
+- Team photo: user-supplied studio group photo, matched to Screenshot 2026-12-21 at 9.39.21 AM.png.
+- Videos: user-supplied ClickZero.mp4 and AMGI KIP-22 announcement (1975282634466172929). Remuxed without re-encoding for progressive playback; preview frames extracted from each video.
+- AMGI transparent white PNG: user's AMGI brand-assets folder, AMGI Logo White (3).png.
+- Rose Bowl PNG rasterized from the official SVG already documented above. UCLA and CSC source PNGs already had transparency; CSS background plates removed.
+- Media illustrates the studio, not individual creative authorship by Rick.
