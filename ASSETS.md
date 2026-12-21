@@ -14,3 +14,6 @@ Artwork identifies career experience; no endorsement is implied. Colors and prop
 - AMGI transparent white PNG: user's AMGI brand-assets folder, AMGI Logo White (3).png.
 - Rose Bowl PNG rasterized from the official SVG already documented above. UCLA and CSC source PNGs already had transparency; CSS background plates removed.
 - Media illustrates the studio, not individual creative authorship by Rick.
+
+## UCLA visual story
+Hero and venue photos sourced from https://uclabruins.com/facilities?id=1 (Rose Bowl, Pauley Pavilion, Drake Stadium, Spieker Aquatics Center). Venue cards link to official profiles. Images are illustrative, not claims that Rick managed the pictured events. Scope metrics and responsibilities remain sourced to the selected résumé. Brand-standard emphasis reflects Rick's description of his DFO responsibility.
