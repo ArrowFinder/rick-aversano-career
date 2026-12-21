@@ -28,3 +28,6 @@ Wasserman Football Center sunset, meeting room, and weight room images and North
 - `assets/venues/forum.jpg`: Discover Los Angeles, https://www.discoverlosangeles.com/things-to-do/kia-forum — Forum exterior at night.
 - `assets/venues/rose-bowl-concert.jpg`: Entertainment.ie public U2: 360° at the Rose Bowl listing, https://entertainment.ie/movies/where-to-watch/u2-3600-at-the-rose-bowl-25449/ — concert still. This predates Rick’s CSC tenure and is explicitly venue context, not an event-management claim.
 - Existing UCLA Athletics and Rick-supplied AMGI/Wasserman imagery reused.
+
+## CSC timeline concert image
+`assets/venues/rose-bowl-on-the-run.jpg`: Jay-Z and Beyoncé at the Rose Bowl, from the Los Angeles Times review dated August 4, 2014: https://www.latimes.com/entertainment/music/posts/la-et-ms-jay-z-beyonce-rose-bowl-show-20140804-story.html . Used to illustrate the CSC concert setting; no individual concert responsibility beyond Rick’s supplied role is asserted.
