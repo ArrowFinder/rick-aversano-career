@@ -12,7 +12,7 @@ Open http://localhost:8080. No build or dependencies required. Content and layou
 
 ## Content provenance
 
-Draft content is adapted from the existing Rick Aversano Live Nation résumé dated December 2026. Dates and metrics need Rick’s final review before using the site in applications. No phone, email, private project data, invented testimonials, or P&L ownership claims are included. Illustrations are original abstract CSS compositions, not venue maps or employer logos. This is a personal website, not an employer-affiliated site.
+Narratives and responsibilities are adapted from Rick’s selected source, RA Resume 6.25.26.docx. The later September 2026 AMGI end date is retained from the existing December résumé draft; the June document predates that departure and says Present. Dates and metrics need Rick’s final review before using the site in applications. No phone, email, private project data, invented testimonials, or P&L ownership claims are included. Illustrations are original abstract CSS compositions, not venue maps or employer logos. This is a personal website, not an employer-affiliated site.
 
 ## Next pass
 
