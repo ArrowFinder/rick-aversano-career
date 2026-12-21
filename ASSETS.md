@@ -31,3 +31,6 @@ Wasserman Football Center sunset, meeting room, and weight room images and North
 
 ## CSC timeline concert image
 `assets/venues/rose-bowl-on-the-run.jpg`: Jay-Z and Beyoncé at the Rose Bowl, from the Los Angeles Times review dated August 4, 2014: https://www.latimes.com/entertainment/music/posts/la-et-ms-jay-z-beyonce-rose-bowl-show-20140804-story.html . Used to illustrate the CSC concert setting; no individual concert responsibility beyond Rick’s supplied role is asserted.
+
+## User-selected Coachella photograph
+`assets/venues/coachella.png`: Same photograph supplied by Rick, retrieved in a wide crop from https://media.pitchfork.com/photos/5e615aec58ffb900080a4914/16:9/w_1280,c_limit/Coachella.png . Source: https://pitchfork.com/news/is-coachella-2020-being-postponed-due-to-coronavirus-concerns/ . Credit: Rich Fury/Getty Images for Coachella. Used as venue context.
