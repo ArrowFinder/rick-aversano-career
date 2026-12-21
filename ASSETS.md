@@ -22,3 +22,9 @@ Added John Wooden Center, Easton Stadium, and Jackie Robinson Stadium photos fro
 
 ## User-supplied career settings
 Wasserman Football Center sunset, meeting room, and weight room images and Northern Colorado field photograph supplied by Rick on December 21, 2026, copied from his Desktop screenshots (10.48.11, 10.48.41, 10.49.27, 10.55.26). These illustrate the settings, not a claim about the date of a photographed event.
+
+## Overview carousel photographs
+- `assets/venues/hollywood-bowl.jpg`: Hollywood Bowl official homepage, https://www.hollywoodbowl.com — Tchaikovsky Spectacular fireworks. Source: https://images.baskercdn.com/hollywoodbowl/media/v/1789583138444/Tchaikovsky-Spectacular-fireworks-over-bowl.jpg?w=1600
+- `assets/venues/forum.jpg`: Discover Los Angeles, https://www.discoverlosangeles.com/things-to-do/kia-forum — Forum exterior at night.
+- `assets/venues/rose-bowl-concert.jpg`: Entertainment.ie public U2: 360° at the Rose Bowl listing, https://entertainment.ie/movies/where-to-watch/u2-3600-at-the-rose-bowl-25449/ — concert still. This predates Rick’s CSC tenure and is explicitly venue context, not an event-management claim.
+- Existing UCLA Athletics and Rick-supplied AMGI/Wasserman imagery reused.
