@@ -63,10 +63,10 @@ body[data-page=home]{--ink:#17283a;--paper:#f4f1e9;--accent:#a8884e;background:v
 .partner-tiles{display:flex;flex-wrap:wrap;align-items:center;gap:34px 48px}
 .partner-tile{position:relative;flex:0 0 145px;min-width:0}.partner-tile.is-open{z-index:5}
 .partner-trigger{appearance:none;width:100%;height:96px;border:0;background:transparent;border-radius:0;box-shadow:none;display:flex;align-items:center;justify-content:center;padding:10px 4px;cursor:pointer}
-.partner-trigger img{width:auto;max-width:100%;height:auto;max-height:68px;object-fit:contain;transition:transform .25s ease;mix-blend-mode:multiply}
+.partner-trigger img{width:auto;max-width:100%;height:auto;max-height:68px;object-fit:contain;transition:transform .25s ease;transform:scale(var(--mark-scale,1));mix-blend-mode:multiply}
 .partner-trigger-dark img{filter:brightness(0);mix-blend-mode:normal}
 .partner-wordmark{font:500 15px/1.4 'DM Sans',sans-serif;color:#17283a;text-align:center}
-.partner-tile.is-open .partner-trigger img{transform:scale(1.12)}
+.partner-tile.is-open .partner-trigger img{transform:scale(calc(var(--mark-scale,1) * 1.12))}
 .partner-trigger:focus-visible{outline:2px solid #997e4e;outline-offset:8px}
 .partner-reveal{position:absolute;top:100%;left:0;min-width:230px;width:250px;max-width:calc(100vw - 44px);padding:14px 17px;background:#172d40;color:#fff;box-shadow:0 6px 20px #10203012;z-index:6;pointer-events:none}
 .partner-tile:last-child .partner-reveal,.partner-tile.reveal-left .partner-reveal{left:auto;right:0}
@@ -80,3 +80,5 @@ header .brand{display:inline-flex;align-items:center;gap:14px;flex-shrink:0;colo
 .partner-trigger img[alt="Robinhood"]{width:145px;max-height:90px;object-fit:contain}
 
 .journey-scene[data-scene=amgi-clickzero]{background:linear-gradient(145deg,#17362f,#7e9d61)}.journey-scene[data-scene=amgi-clickzero]>img{object-fit:contain;object-position:center bottom}.journey-rail{overflow-x:auto;grid-template-columns:repeat(9,minmax(62px,1fr))}.journey-rail a{min-width:0}.journey-rail a span:last-child{font-size:10px}
+
+.partner-trigger img[alt="Hollywood Bowl"],.partner-trigger img[alt="The Forum"],.partner-trigger img[alt="United Airlines"],.partner-trigger img[alt="Los Angeles Times"]{--mark-scale:1.7}.partner-trigger img[alt="Riddell"]{--mark-scale:1.45}
