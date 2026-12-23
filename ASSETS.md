@@ -66,3 +66,6 @@ Official source files: Coinbase press logo ZIP; Visa homepage logo; Salesforce h
 Mastercard, Salesforce and Steam: https://github.com/gilbarbara/logos/tree/main/logos (unmodified full-color SVG artwork rendered to PNG). Robinhood wordmark extracted from the official homepage header. Failed downloads listed above were not used.
 
 Visa: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/visa.svg — full-color mark for light backgrounds.
+
+## Personal mark
+`dist/assets/rick-monogram.png`: Rick-provided RLA.png, used unchanged as the site header mark and favicon.

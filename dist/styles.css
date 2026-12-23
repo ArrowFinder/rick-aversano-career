@@ -73,3 +73,6 @@ body[data-page=home]{--ink:#17283a;--paper:#f4f1e9;--accent:#a8884e;background:v
 @media(prefers-reduced-motion:reduce){.partner-trigger{transition:none}.partner-tile.is-open .partner-trigger{transform:none}}
 
 .partner-tile.reveal-left .partner-reveal{left:auto;right:0}
+
+/* Personal signature mark */
+header .brand{display:inline-flex;align-items:center;gap:12px;flex-shrink:0}header .brand .personal-mark{display:block;width:48px;height:48px;object-fit:contain}header .brand .brand-name{color:inherit;white-space:nowrap}@media(max-width:700px){header .brand .personal-mark{width:40px;height:40px}header .brand{gap:9px}}
