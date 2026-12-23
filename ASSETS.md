@@ -81,3 +81,5 @@ Visa: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/visa.svg —
 - ClickZero timeline artwork: https://www.amgistudios.com/_astro/click-zero.ChLSyE6W_Z1qEWAS.webp
 - AFCA: https://www.afca.com/wp-content/uploads/2023/04/AFCA-Logo-No-Bar-2020-768x175.png
 - Pac-12: ESPN conference identity, https://a4.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fncaa_conf%2F500%2F9.png
+
+- Header and favicon now share the user-supplied RLAScript.png artwork under a fresh asset filename; overview header name explicitly uses black.
