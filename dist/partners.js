@@ -6,7 +6,7 @@ function partnerSection(key){
 document.addEventListener('DOMContentLoaded',()=>{
  const tiles=[...document.querySelectorAll('.partner-tile')];
  function set(tile,open){tile.classList.toggle('is-open',open);tile.querySelector('button').setAttribute('aria-expanded',String(open));tile.querySelector('.partner-reveal').hidden=!open;}
- function show(tile){tiles.forEach(t=>set(t,t===tile));const panel=tile.querySelector(".partner-reveal");tile.classList.remove("reveal-left");if(panel.getBoundingClientRect().right>window.innerWidth-22)tile.classList.add("reveal-left");}
+ function show(tile){tiles.forEach(t=>set(t,t===tile));const panel=tile.querySelector('.partner-reveal');panel.style.transform='';const r=panel.getBoundingClientRect(),margin=22;const shift=r.left<margin?margin-r.left:r.right>innerWidth-margin?innerWidth-margin-r.right:0;panel.style.transform=`translateX(${shift}px)`;}
  tiles.forEach(tile=>{const button=tile.querySelector('button');
  tile.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')show(tile)});
  tile.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')set(tile,false)});
@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  button.addEventListener('blur',()=>set(tile,false));
  button.addEventListener('click',e=>{if(e.detail===0||e.pointerType==='touch'){const open=tile.classList.contains('is-open');tiles.forEach(t=>set(t,false));if(!open)show(tile)}else show(tile)});
  });
+ addEventListener('resize',()=>tiles.forEach(t=>set(t,false)));
  document.addEventListener('keydown',e=>{if(e.key==='Escape')tiles.forEach(t=>set(t,false))});
  document.addEventListener('pointerdown',e=>{if(!e.target.closest('.partner-tile'))tiles.forEach(t=>set(t,false))});
 });
