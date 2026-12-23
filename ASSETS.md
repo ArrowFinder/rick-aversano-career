@@ -56,3 +56,13 @@ Additional partner logo source files:
 - hollywoodbowl: https://images.squarespace-cdn.com/content/v1/582a4ade440243c12b2ac30b/1695092892784-K5PZDJA4SHZJMWFUCZO6/logo_hollywoodbowl.png
 - mpsf: https://www.sacstateaquaticcenter.com/sites/main/files/imagecache/lightbox/main-images/mountain_pacific_sports_federation_logo.svg_.png
 - foxsports: https://image.pngaaa.com/716/757716-middle.png
+
+## Partner color refresh
+Official source files: Coinbase press logo ZIP; Visa homepage logo; Salesforce homepage cloud; NFL homepage shield; ESPN homepage red wordmark. Original PNG/SVG colors preserved. United full-color mark from soaring-symbols. Secondary logo mirrors below, checked visually before use.
+- mastercard: https://logodownload.org/wp-content/uploads/2014/07/mastercard-logo-novo-3.png
+- marriott: https://www.youstock.com/app/uploads/2026/04/logo-marriott.webp
+- robinhood: https://e7.pngegg.com/pngimages/996/613/png-clipart-robinhood-green-feather-tech-companies.png
+
+Mastercard, Salesforce and Steam: https://github.com/gilbarbara/logos/tree/main/logos (unmodified full-color SVG artwork rendered to PNG). Robinhood wordmark extracted from the official homepage header. Failed downloads listed above were not used.
+
+Visa: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/visa.svg — full-color mark for light backgrounds.
