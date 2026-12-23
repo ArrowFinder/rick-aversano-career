@@ -69,3 +69,15 @@ Visa: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/visa.svg —
 
 ## Personal mark
 `dist/assets/rick-monogram.png`: Rick-provided RLA.png, used unchanged as the site header mark and favicon.
+
+## Standalone partner logos and script favicon
+- Personal favicon: user supplied RLAScript.png, copied without artwork edits.
+- Lux Bus America: https://luxbusamerica.com/wp-content/uploads/2026/02/LUX_BUS_AMERICA_LOGO_2C.svg (PNG conversion).
+- Transportation Charter Services: https://www.tcsbus.com/wp-content/uploads/2024/07/tcs-logo-e1585071111472.png
+- Yum: official Yum media library, yum-bubble@4x.png.
+- Additional PNG marks: NCAA, AFCA, LAX, Riddell, Los Angeles Times, Forum, Vans Warped Tour, Fenwick and Coldplay; sourced company artwork.
+
+- My Pet Hooligan timeline artwork: https://www.mypethooligan.com/en ; official Contentful hero-image.png.
+- ClickZero timeline artwork: https://www.amgistudios.com/_astro/click-zero.ChLSyE6W_Z1qEWAS.webp
+- AFCA: https://www.afca.com/wp-content/uploads/2023/04/AFCA-Logo-No-Bar-2020-768x175.png
+- Pac-12: ESPN conference identity, https://a4.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fncaa_conf%2F500%2F9.png
