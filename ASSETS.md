@@ -34,3 +34,25 @@ Wasserman Football Center sunset, meeting room, and weight room images and North
 
 ## User-selected Coachella photograph
 `assets/venues/coachella.png`: Same photograph supplied by Rick, retrieved in a wide crop from https://media.pitchfork.com/photos/5e615aec58ffb900080a4914/16:9/w_1280,c_limit/Coachella.png . Source: https://pitchfork.com/news/is-coachella-2020-being-postponed-due-to-coronavirus-concerns/ . Credit: Rich Fury/Getty Images for Coachella. Used as venue context.
+
+## Partner marks
+PNG marks rendered from Simple Icons 11.15.0 where available; upstream brand provenance is in the package metadata. Pac-12 and Animoca marks sourced from their official sites. Existing Rose Bowl mark reused. Organizations without a verified downloadable logo are shown by name, with no invented mark. TSC identity and the unnamed second bus operator remain unresolved; Xbox role details were not supplied.
+- coinbase: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/coinbase.svg
+- robinhood: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/robinhood.svg
+- visa: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/visa.svg
+- mastercard: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/mastercard.svg
+- epicgames: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/epicgames.svg
+- steam: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/steam.svg
+- salesforce: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/salesforce.svg
+- nike: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/nike.svg
+- jordan: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/jordan.svg
+- underarmour: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/underarmour.svg
+- unitedairlines: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/unitedairlines.svg
+- marriott: https://cdn.jsdelivr.net/npm/simple-icons@11.15.0/icons/marriott.svg
+- pac12: https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/pac-12.com/images/responsive_2024/new-logo_main.svg
+- animoca: https://cdn.prod.website-files.com/694b47ff8f3088ab9288889c/694b47ff8f3088ab928888ff_logo.svg
+
+Additional partner logo source files:
+- hollywoodbowl: https://images.squarespace-cdn.com/content/v1/582a4ade440243c12b2ac30b/1695092892784-K5PZDJA4SHZJMWFUCZO6/logo_hollywoodbowl.png
+- mpsf: https://www.sacstateaquaticcenter.com/sites/main/files/imagecache/lightbox/main-images/mountain_pacific_sports_federation_logo.svg_.png
+- foxsports: https://image.pngaaa.com/716/757716-middle.png
