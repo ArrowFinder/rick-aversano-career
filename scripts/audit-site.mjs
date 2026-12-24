@@ -9,13 +9,15 @@ const rendered=new Map();
 for(const [page,route] of Object.entries(routes)){
  const document={body:{dataset:{page},innerHTML:''},addEventListener(){}};
  const context=vm.createContext({document});
- for(const file of ['partners.js','journey.js','app.js']){
+ const shell=fs.readFileSync(path.join(root,route,'index.html'),'utf8');
+ const scripts=[...shell.matchAll(/<script\b[^>]*src="([^"]+)"[^>]*>/g)].map(m=>path.basename(m[1].split('?')[0]));
+ assert.ok(scripts.includes('app.js'),`${route} must load app.js`);
+ for(const file of scripts){
   let source=fs.readFileSync(path.join(root,file),'utf8');
   // Browser-only interaction initializers are checked separately in the browser.
   if(file==='app.js')source=source.replace("if(page==='journey')initJourney();",'').replace("if(page==='home')initOverviewHero();",'');
   vm.runInContext(source,context,{filename:file});
  }
- const shell=fs.readFileSync(path.join(root,route,'index.html'),'utf8');
  assert.match(shell,/<html lang="en"/);
  assert.match(shell,/name="viewport" content="width=device-width,initial-scale=1"/);
  const html=document.body.innerHTML;
