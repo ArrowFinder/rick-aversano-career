@@ -87,3 +87,6 @@ Visa: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/visa.svg —
 ## Supplied career photographs
 
 Five user-supplied images matched to local Desktop screenshots and encoded as lossless WebP without cropping or retouching: UCLA team flight, Lux Bus at the Rose Bowl, Wasserman practice field, AMGI studio floor, and My Pet Hooligan playtesting. Display framing is responsive CSS. Originals remain unchanged. The alternate playtest view was omitted to avoid repetition. No event dates or identities were inferred from photographs.
+
+### AMGI live audience photographs
+- `mph-live-audience.webp` and `mph-exhibition.webp`: user-supplied My Pet Hooligan exhibition photographs, matched to the two Desktop screenshots supplied on December 23. Lossless WebP conversion; no retouching or cropping. Event name and date are intentionally unspecified.

@@ -122,3 +122,11 @@ footer{flex-wrap:wrap;gap:8px 24px}
 .chapter-photo,.chapter-photo-shade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}.chapter-photo-shade{background:linear-gradient(90deg,#141b25ed,#141b25b0 60%,#141b2566)}
 .chapter-hero>.eyebrow{position:relative;z-index:2}
 @media(max-width:700px){.operation-photos,.studio-workshop{padding:48px 24px}.operation-photo-heading{grid-template-columns:1fr;gap:20px;margin-bottom:28px}.travel-photo-pair{grid-template-columns:1fr;gap:28px}.operation-photos img{height:auto;max-height:460px;object-fit:cover}.chapter-photo{object-position:65% center}.studio-workshop img{max-height:none}}
+
+/* Live audience photographs */
+.studio-audience{padding:70px max(6vw,24px);background:#f6f4ef;color:#17283a}
+.audience-photo-pair{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:28px;max-width:1400px;margin:auto}
+.audience-photo-pair figure{margin:0;min-width:0}
+.audience-photo-pair img{display:block;width:100%;height:auto}
+.audience-photo-pair figcaption{font-size:12px;line-height:1.6;padding-top:14px;color:#53606b}
+@media(max-width:700px){.studio-audience{padding:48px 24px}.audience-photo-pair{grid-template-columns:1fr;gap:28px}}
