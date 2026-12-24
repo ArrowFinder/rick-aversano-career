@@ -130,3 +130,13 @@ footer{flex-wrap:wrap;gap:8px 24px}
 .audience-photo-pair img{display:block;width:100%;height:auto}
 .audience-photo-pair figcaption{font-size:12px;line-height:1.6;padding-top:14px;color:#53606b}
 @media(max-width:700px){.studio-audience{padding:48px 24px}.audience-photo-pair{grid-template-columns:1fr;gap:28px}}
+
+/* Timeline hierarchy: credentials and role first, narrative second. */
+.journey-step-top .eyebrow{font-size:14px;line-height:1.5;max-width:380px}
+.journey-org{font-size:clamp(25px,2.2vw,36px);line-height:1.2;margin:30px 0 10px;font-weight:700}
+.journey-role{font-size:clamp(19px,1.6vw,25px);line-height:1.4;color:#394957;font-weight:600}
+.journey-step h2{font-size:clamp(27px,2.4vw,38px);line-height:1.15;margin:25px 0 20px;font-weight:500}
+.journey-facts>div{min-width:0}
+.journey-facts strong{font-size:clamp(26px,2.3vw,34px);line-height:1.15;overflow-wrap:break-word}
+@media(max-width:700px){.journey-step-top .eyebrow{font-size:13px}.journey-org{font-size:27px}.journey-role{font-size:20px}.journey-step h2{font-size:27px}.journey-facts{gap:24px 18px}.journey-facts strong{font-size:26px}}
+@media(max-width:380px){.journey-facts{grid-template-columns:1fr}}
