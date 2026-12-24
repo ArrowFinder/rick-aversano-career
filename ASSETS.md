@@ -90,3 +90,8 @@ Five user-supplied images matched to local Desktop screenshots and encoded as lo
 
 ### AMGI live audience photographs
 - `mph-live-audience.webp` and `mph-exhibition.webp`: user-supplied My Pet Hooligan exhibition photographs, matched to the two Desktop screenshots supplied on December 23. Lossless WebP conversion; no retouching or cropping. Event name and date are intentionally unspecified.
+
+### CSC festival wordmarks
+- Coachella: https://media.coachella.com/content/coachella-2026/logo-coachella.svg (official website footer, rendered as PNG).
+- Stagecoach: https://aegwebprod.blob.core.windows.net/content/logo_images/825/O2LkHMk4U73E3oodHlsbykYmKwaUC8YfvExeel4f.png (official website footer PNG).
+- CSC hero reuses the user-supplied Coachella photograph already in `assets/venues/coachella.png`.

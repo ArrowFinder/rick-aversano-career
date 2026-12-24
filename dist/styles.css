@@ -161,3 +161,8 @@ footer{flex-wrap:wrap;gap:8px 24px}
 
 .ticker-logo img[src*="assets/rose-bowl.png"]{filter:brightness(0)}
 .ticker-logo img[src*="unitedairlines.png"],.ticker-logo img[src*="latimes.png"],.ticker-logo img[src*="hollywoodbowl.png"],.ticker-logo img[src*="forum.png"]{transform:scale(1.5)}
+
+.ticker-logo img[src*="partners/coachella.png"],.ticker-logo img[src*="partners/stagecoach.png"]{filter:brightness(0)}
+.chapter-hero.rose-bowl{background:#17283a;isolation:isolate;overflow:hidden}
+.chapter-hero.rose-bowl .chapter-photo,.chapter-hero.rose-bowl .chapter-photo-shade{z-index:-1}
+.chapter-hero.rose-bowl .chapter-photo{object-position:center 62%}
