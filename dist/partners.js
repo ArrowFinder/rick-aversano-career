@@ -2,22 +2,27 @@ const partnerGroups={"rose-bowl": [{"title": "Venue relationships", "items": [{"
 function partnerSection(key,scope="all"){
  const source=partnerGroups[key];if(!source)return '';
  const groups=scope==='football'?source.filter(g=>g.title.startsWith('Football')):scope==='athletics'?source.filter(g=>g.title.startsWith('Athletics')):source;
- const sectionId=scope==='all'?'partners':scope+'-partners';
- const heading=scope==='football'?'Football relationships.':scope==='athletics'?'Athletics relationships.':'The people around the plan.';
- return `<section id="${sectionId}" class="partner-section" aria-labelledby="${sectionId}-heading"><div class="eyebrow">Relationships behind delivery</div><h2 id="${sectionId}-heading">${heading}</h2><p class="partner-intro">Selected relationships across operations, delivery, and growth. Explore a logo to see my role.</p>${groups.map((g,i)=>`<div class="partner-collection"><h3 class="partner-collection-title">${g.title}</h3><div class="partner-tiles">${g.items.map((p,j)=>{const id=`partner-${key}-${scope}-${i}-${j}`;return `<div class="partner-tile"><button type="button" class="partner-trigger ${p.logo==='rose-bowl.png'?'partner-trigger-dark':''}" aria-label="${p.name.replaceAll('&','&amp;')} — my role" aria-expanded="false" aria-controls="${id}">${p.logo?`<img loading="lazy" src="${base}assets/${p.logo}?v=logos17" alt="${p.name.replaceAll('&','&amp;')}" width="160" height="90">`:`<span class="partner-wordmark">${p.name}</span>`}</button><div class="partner-reveal" id="${id}" hidden><h4>${p.name}</h4><p>${p.note}</p></div></div>`}).join('')}</div></div>`).join('')}</section>`;
+ const items=groups.flatMap(g=>g.items),id=scope==='all'?'partners':scope+'-partners';
+ const label=scope==='football'?'UCLA Football':scope==='athletics'?'UCLA Athletics':key==='amgi'?'AMGI':'CSC';
+ const marks=items.map((p,i)=>`<button type="button" class="ticker-logo" aria-label="${p.name.replaceAll('&','&amp;')} — my role" aria-describedby="${id}-note" data-note="${p.note}" data-company="${p.name.replaceAll('&','&amp;')}"><img loading="lazy" src="${base}assets/${p.logo}?v=logos17" alt="${p.name.replaceAll('&','&amp;')}" width="160" height="90"></button>`).join('');
+ const copies=items.map(p=>`<span class="ticker-logo"><img loading="lazy" src="${base}assets/${p.logo}?v=logos17" alt="" width="160" height="90"></span>`).join('');
+ return `<section id="${id}" class="partner-ticker ${scope==='football'?'ticker-dark':''}" aria-label="${label} professional relationships"><div class="ticker-window"><div class="ticker-track"><div class="ticker-set">${marks}</div><div class="ticker-set" aria-hidden="true" inert>${copies}</div><div class="ticker-set" aria-hidden="true" inert>${copies}</div><div class="ticker-set" aria-hidden="true" inert>${copies}</div></div></div><button type="button" class="ticker-toggle" aria-label="Pause ${label} logo movement" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button><div id="${id}-note" class="ticker-note" role="tooltip" hidden></div></section>`;
 }
 document.addEventListener('DOMContentLoaded',()=>{
- const tiles=[...document.querySelectorAll('.partner-tile')];
- function set(tile,open){tile.classList.toggle('is-open',open);tile.querySelector('button').setAttribute('aria-expanded',String(open));tile.querySelector('.partner-reveal').hidden=!open;}
- function show(tile){tiles.forEach(t=>set(t,t===tile));const panel=tile.querySelector('.partner-reveal');panel.style.transform='';const r=panel.getBoundingClientRect(),margin=22;const shift=r.left<margin?margin-r.left:r.right>innerWidth-margin?innerWidth-margin-r.right:0;panel.style.transform=`translateX(${shift}px)`;}
- tiles.forEach(tile=>{const button=tile.querySelector('button');
- tile.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')show(tile)});
- tile.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')set(tile,false)});
- button.addEventListener('focus',()=>{if(button.matches(':focus-visible'))show(tile)});
- button.addEventListener('blur',()=>set(tile,false));
- button.addEventListener('click',e=>{if(e.detail===0||e.pointerType==='touch'){const open=tile.classList.contains('is-open');tiles.forEach(t=>set(t,false));if(!open)show(tile)}else show(tile)});
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ document.querySelectorAll('.partner-ticker').forEach(ticker=>{
+  const view=ticker.querySelector('.ticker-window'),set=ticker.querySelector('.ticker-set'),toggle=ticker.querySelector('.ticker-toggle'),note=ticker.querySelector('.ticker-note');
+  let paused=reduced.matches,hover=false,focused=false,visible=false,last=0,frame=0,position=0;
+  const updateToggle=()=>{toggle.setAttribute('aria-pressed',String(paused));toggle.setAttribute('aria-label',(paused?'Resume':'Pause')+' logo movement');toggle.firstElementChild.textContent=paused?'▶':'Ⅱ'};
+  function hide(){note.hidden=true;ticker.querySelectorAll('.ticker-logo').forEach(b=>b.classList.remove('is-active'))}
+  function show(button){hide();button.classList.add('is-active');note.textContent=button.dataset.company+' · '+button.dataset.note;note.hidden=false;const r=button.getBoundingClientRect();note.style.left=Math.max(12,Math.min(r.left,innerWidth-note.offsetWidth-12))+'px';note.style.top=Math.max(12,r.top-note.offsetHeight-12)+'px'}
+  function tick(now){if(last&&visible&&!document.hidden&&!paused&&!hover&&!focused&&!reduced.matches){position+=Math.min(now-last,50)*.018;const width=set.getBoundingClientRect().width;if(position>=width)position-=width;view.scrollLeft=position}last=now;frame=requestAnimationFrame(tick)}
+  const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible&&!frame){last=0;frame=requestAnimationFrame(tick)}else if(!visible&&frame){cancelAnimationFrame(frame);frame=0;hide()}});observer.observe(ticker);
+  toggle.addEventListener('click',()=>{paused=!paused;updateToggle();hide()});
+  ticker.addEventListener('pointerenter',()=>hover=true);ticker.addEventListener('pointerleave',()=>{hover=false;hide()});
+  ticker.addEventListener('focusin',()=>focused=true);ticker.addEventListener('focusout',e=>{if(!ticker.contains(e.relatedTarget)){focused=false;hide()}});
+  ticker.querySelectorAll('button.ticker-logo').forEach(b=>{b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')show(b)});b.addEventListener('focus',()=>show(b));b.addEventListener('click',()=>{paused=true;updateToggle();show(b)})});
+  view.addEventListener('wheel',()=>{paused=true;updateToggle()},{passive:true});view.addEventListener('touchstart',()=>{paused=true;updateToggle()},{passive:true});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});document.addEventListener('pointerdown',e=>{if(!ticker.contains(e.target))hide()});addEventListener('scroll',hide,{passive:true});addEventListener('resize',hide);reduced.addEventListener('change',()=>{paused=reduced.matches;updateToggle()});updateToggle();
  });
- addEventListener('resize',()=>tiles.forEach(t=>set(t,false)));
- document.addEventListener('keydown',e=>{if(e.key==='Escape')tiles.forEach(t=>set(t,false))});
- document.addEventListener('pointerdown',e=>{if(!e.target.closest('.partner-tile'))tiles.forEach(t=>set(t,false))});
 });

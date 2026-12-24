@@ -41,5 +41,5 @@ for(const [route,{html,ids}] of rendered){
  }
 }
 assert.equal((rendered.get('/journey/').html.match(/class="journey-step"/g)||[]).length,9);
-for(const route of ['/ucla/','/rose-bowl/','/amgi/'])assert.ok(rendered.get(route).html.includes('partner-trigger'));
+for(const route of ['/ucla/','/rose-bowl/','/amgi/'])assert.ok(rendered.get(route).html.includes('ticker-logo'));
 console.log(`PASS: ${rendered.size} rendered pages, ${references} local references, unique IDs, headings, alt attributes, anchors and 9 timeline chapters.`);

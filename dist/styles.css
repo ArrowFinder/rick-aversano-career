@@ -140,3 +140,24 @@ footer{flex-wrap:wrap;gap:8px 24px}
 .journey-facts strong{font-size:clamp(26px,2.3vw,34px);line-height:1.15;overflow-wrap:break-word}
 @media(max-width:700px){.journey-step-top .eyebrow{font-size:13px}.journey-org{font-size:27px}.journey-role{font-size:20px}.journey-step h2{font-size:27px}.journey-facts{gap:24px 18px}.journey-facts strong{font-size:26px}}
 @media(max-width:380px){.journey-facts{grid-template-columns:1fr}}
+/* Quiet section footers: 64px logo tickers on the section background. */
+.partner-ticker{height:64px;max-height:72px;display:flex;align-items:center;background:inherit;color:inherit;position:relative;padding:0 5%;gap:12px}
+.partner-ticker.ticker-dark{background:#102b46;color:#fff}
+.ticker-window{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-behavior:auto;overscroll-behavior-x:contain}
+.ticker-window::-webkit-scrollbar{display:none}
+.ticker-track,.ticker-set{display:flex;align-items:center;width:max-content;flex-shrink:0}
+.ticker-set{gap:42px;padding-right:42px}
+.ticker-logo{display:flex;align-items:center;justify-content:center;flex:0 0 112px;width:112px;height:60px;padding:10px 6px;border:0;border-radius:0;background:transparent;box-shadow:none;cursor:pointer}
+.ticker-logo img{display:block;width:auto;height:auto;max-width:100px;max-height:34px;object-fit:contain;filter:grayscale(1);opacity:.58;mix-blend-mode:multiply;transition:opacity .2s}
+.ticker-dark .ticker-logo img{filter:grayscale(1) invert(1);mix-blend-mode:screen;opacity:.65}
+.ticker-logo:hover img,.ticker-logo:focus-visible img,.ticker-logo.is-active img{opacity:.95}
+.ticker-toggle{flex:0 0 32px;height:44px;padding:0;border:0;background:transparent;color:inherit;opacity:.5;font-size:12px;cursor:pointer}
+.ticker-toggle:hover,.ticker-toggle:focus-visible{opacity:1}
+.ticker-logo:focus-visible{outline:1px solid currentColor;outline-offset:-5px}
+.ticker-note{position:fixed;z-index:50;max-width:min(310px,calc(100vw - 24px));padding:10px 14px;background:#17283a;color:white;box-shadow:0 3px 18px #0002;font-size:12px;line-height:1.5;pointer-events:none}
+@media(max-width:700px){.partner-ticker{padding-inline:20px}.ticker-set{gap:26px;padding-right:26px}.ticker-logo{flex-basis:100px;width:100px}.ticker-logo img{max-width:88px;max-height:30px}}
+@media(prefers-reduced-motion:reduce){.ticker-logo img{transition:none}.ticker-set[aria-hidden]{display:none}.ticker-toggle{display:none}}
+@media print{.partner-ticker{height:auto;max-height:none}.ticker-window{overflow:visible}.ticker-set{flex-wrap:wrap;width:auto}.ticker-set[aria-hidden],.ticker-toggle,.ticker-note{display:none}}
+
+.ticker-logo img[src*="assets/rose-bowl.png"]{filter:brightness(0)}
+.ticker-logo img[src*="unitedairlines.png"],.ticker-logo img[src*="latimes.png"],.ticker-logo img[src*="hollywoodbowl.png"],.ticker-logo img[src*="forum.png"]{transform:scale(1.5)}
