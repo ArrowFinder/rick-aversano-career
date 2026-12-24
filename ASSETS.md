@@ -83,3 +83,7 @@ Visa: https://raw.githubusercontent.com/gilbarbara/logos/main/logos/visa.svg —
 - Pac-12: ESPN conference identity, https://a4.espncdn.com/combiner/i?img=%2Fi%2Fteamlogos%2Fncaa_conf%2F500%2F9.png
 
 - Header and favicon now share the user-supplied RLAScript.png artwork under a fresh asset filename; overview header name explicitly uses black.
+
+## Supplied career photographs
+
+Five user-supplied images matched to local Desktop screenshots and encoded as lossless WebP without cropping or retouching: UCLA team flight, Lux Bus at the Rose Bowl, Wasserman practice field, AMGI studio floor, and My Pet Hooligan playtesting. Display framing is responsive CSS. Originals remain unchanged. The alternate playtest view was omitted to avoid repetition. No event dates or identities were inferred from photographs.
