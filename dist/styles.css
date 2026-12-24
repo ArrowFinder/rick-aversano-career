@@ -166,3 +166,7 @@ footer{flex-wrap:wrap;gap:8px 24px}
 .chapter-hero.rose-bowl{background:#17283a;isolation:isolate;overflow:hidden}
 .chapter-hero.rose-bowl .chapter-photo,.chapter-hero.rose-bowl .chapter-photo-shade{z-index:-1}
 .chapter-hero.rose-bowl .chapter-photo{object-position:center 62%}
+
+.profile-copy .profile-intro{font-size:17px;line-height:1.8}
+.editorial-home>.partner-ticker{background:#e9e6dc}
+.ticker-logo img[src*="assets/amgi.png"]{filter:brightness(0)}
