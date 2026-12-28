@@ -184,3 +184,11 @@ footer{flex-wrap:wrap;gap:8px 24px}
 /* Name first, location and leadership line directly below. */
 .profile-copy h1{margin-top:0;margin-bottom:24px}
 .profile-copy>.eyebrow{margin-bottom:24px}
+
+/* Geometric UI icons never use platform emoji fonts. */
+.ui-arrow{display:inline-block;position:relative;width:18px;height:18px;vertical-align:middle;flex-shrink:0;font-size:initial}
+.ui-arrow:before{content:"";position:absolute;left:2px;top:8px;width:13px;border-top:1.5px solid currentColor}
+.ui-arrow:after{content:"";position:absolute;right:3px;top:4px;width:8px;height:8px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg)}
+.ui-arrow-diagonal{transform:rotate(-45deg)}.ui-arrow-down{transform:rotate(90deg)}.ui-arrow-left{transform:rotate(180deg)}
+.ui-pause{display:inline-block;width:9px;height:12px;border-left:2px solid currentColor;border-right:2px solid currentColor;vertical-align:middle}
+.ui-play{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid currentColor;vertical-align:middle}
