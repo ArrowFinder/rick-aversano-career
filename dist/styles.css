@@ -224,3 +224,11 @@ footer{flex-wrap:wrap;gap:8px 24px}
 .journey-step h2{margin-top:20px;margin-bottom:16px}
 .chapter-body,.about-grid,.journey-invitation{gap:28px}
 }
+
+/* Always available printable resume, independent of page scroll. */
+.resume-button{position:fixed;top:20px;right:20px;z-index:100;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 17px;background:#17283a;color:#fff;border:1px solid #17283a;border-radius:3px;font:600 13px/1.2 'DM Sans',sans-serif;box-shadow:0 2px 8px #0002;white-space:nowrap}
+.resume-button:hover{background:#28465f}.resume-button:focus-visible{outline:3px solid #b49a68;outline-offset:3px}
+header,body[data-page=home] header{padding-right:165px}
+@media(max-width:1000px) and (min-width:701px){header nav{flex-wrap:wrap}}
+@media(max-width:700px){header,body[data-page=home] header{padding-right:24px}.resume-button{top:18px;right:12px;padding:10px 12px;font-size:12px}header .brand,body[data-page=home] header .brand{font-size:17px;gap:8px;padding-right:116px;min-height:48px}header .personal-mark{width:36px;height:42px;object-fit:contain}header nav{width:100%}}
+@media print{.resume-button{display:none!important}}
