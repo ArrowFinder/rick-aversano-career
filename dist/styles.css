@@ -192,3 +192,35 @@ footer{flex-wrap:wrap;gap:8px 24px}
 .ui-arrow-diagonal{transform:rotate(-45deg)}.ui-arrow-down{transform:rotate(90deg)}.ui-arrow-left{transform:rotate(180deg)}
 .ui-pause{display:inline-block;width:9px;height:12px;border-left:2px solid currentColor;border-right:2px solid currentColor;vertical-align:middle}
 .ui-play{display:inline-block;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid currentColor;vertical-align:middle}
+
+/* Spacing pass: tighter transitions, comfortable reading and touch targets. */
+@media screen{
+.editorial-statement{padding-block:64px;column-gap:clamp(32px,4vw,60px)}
+.selected-experience{padding-top:56px;padding-bottom:64px}
+.editorial-section-head{margin-bottom:28px}
+.experience-pair{margin-top:36px;gap:32px}
+.experience-copy{padding-block:38px}
+.journey-invitation{padding-block:60px;gap:40px}
+.chapter-body,.about-grid{padding-block:48px;gap:48px}
+.about-header{padding-block:52px}
+.dfo-focus,.venue-world,.football-home{padding-block:56px}
+.studio-intro,.studio-films{padding-block:46px}
+.operation-photos,.studio-workshop,.studio-audience{padding-block:52px}
+.journey-intro{padding-top:56px;padding-bottom:48px}
+.journey-end{padding-block:60px}
+.journey-step{padding-block:52px;min-height:82vh}
+.journey-org{margin-top:22px}
+.through-copy blockquote{margin-bottom:24px}
+}
+@media screen and (max-width:700px){
+.profile-copy{padding-top:36px;padding-bottom:36px}
+.editorial-statement,.selected-experience,.journey-invitation,.chapter-body,.about-grid,.about-header,.dfo-focus,.venue-world,.football-home,.operation-photos,.studio-workshop,.studio-audience{padding-top:36px;padding-bottom:36px}
+.studio-intro,.studio-films{padding-top:32px;padding-bottom:32px}
+.editorial-section-head{margin-bottom:22px}
+.experience-copy{padding-top:28px;padding-bottom:28px}
+.experience-pair{margin-top:28px;gap:30px}
+.journey-intro,.journey-end{padding-top:36px;padding-bottom:36px}
+.journey-step{padding-top:32px;padding-bottom:32px;min-height:0}
+.journey-step h2{margin-top:20px;margin-bottom:16px}
+.chapter-body,.about-grid,.journey-invitation{gap:28px}
+}
