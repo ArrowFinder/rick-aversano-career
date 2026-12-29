@@ -233,11 +233,15 @@ header,body[data-page=home] header{padding-right:165px}
 @media(max-width:700px){header,body[data-page=home] header{padding-right:24px}.resume-button{top:18px;right:12px;padding:10px 12px;font-size:12px}header .brand,body[data-page=home] header .brand{font-size:17px;gap:8px;padding-right:116px;min-height:48px}header .personal-mark{width:36px;height:42px;object-fit:contain}header nav{width:100%}}
 @media print{.resume-button{display:none!important}}
 
-/* Official full-color stadium mark; blend white source paper into the banner. */
-.ticker-logo img[src*="rose-bowl-color.png"]{width:100px;height:100px;max-width:none;max-height:none;object-fit:contain;clip-path:inset(23% 0 29% 0);mix-blend-mode:multiply;transform:translateY(3px)}
-@media(max-width:700px){.ticker-logo img[src*="rose-bowl-color.png"]{width:88px;height:88px}}
-
-/* Chronological workplace strip, with separate UCLA chapters. */
-.credential-strip{grid-template-columns:1.1fr repeat(4,1fr)}
-@media(max-width:1100px){.credential-strip{grid-template-columns:repeat(4,1fr)}.credential-label{grid-column:1/-1}}
-@media(max-width:700px){.credential-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.credential-strip>div{flex-direction:row;align-items:center;gap:12px}}
+/* Match visible artwork height rather than the source canvas. */
+.partner-ticker{--logo-height:32px}
+.ticker-set{gap:32px;padding-right:32px}
+.ticker-logo{flex:0 0 auto;width:auto;height:60px;padding:14px 8px}
+.ticker-art{display:block;position:relative;overflow:hidden;height:var(--logo-height);width:calc(var(--logo-height)*var(--ratio));flex:none;transition:transform .2s ease}
+.partner-ticker .ticker-logo .ticker-art img{position:absolute;left:calc(var(--logo-height)*var(--x));top:calc(var(--logo-height)*var(--y));width:calc(var(--logo-height)*var(--w));height:calc(var(--logo-height)*var(--h));max-width:none;max-height:none;scale:1;transform:none;clip-path:none;object-fit:fill}
+.ticker-logo:hover .ticker-art,.ticker-logo:focus-visible .ticker-art{transform:scale(1.06)}
+.partner-ticker .ticker-logo img[src*="rose-bowl-color.png"]{mix-blend-mode:multiply}
+.credential-strip{grid-template-columns:1.1fr repeat(3,1fr)}
+@media(max-width:1100px){.credential-strip{grid-template-columns:repeat(3,1fr)}.credential-label{grid-column:1/-1}}
+@media(max-width:700px){.partner-ticker{--logo-height:28px}.ticker-set{gap:24px;padding-right:24px}.ticker-logo{height:60px;padding:16px 6px}.credential-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.credential-strip>div{flex-direction:column;align-items:flex-start;gap:10px}}
+@media(prefers-reduced-motion:reduce){.ticker-art{transition:none}}
