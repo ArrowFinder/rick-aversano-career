@@ -322,3 +322,17 @@ body>header.nav-collapsed nav a{padding:12px 4px}
 }
 
 .contact-rick{padding:28px max(6vw,24px);background:var(--paper);color:var(--ink);font-size:18px;font-weight:500}.contact-rick a{color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}.contact-rick a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+
+/* Keep the journey image and its title below the persistent navigation. */
+@media screen{
+ .journey-stage{top:88px;height:calc(100vh - 88px);height:calc(100dvh - 88px)}
+ .journey-step{scroll-margin-top:108px}
+}
+@media screen and (max-width:700px){
+ .journey-stage{height:260px}
+ .journey-step{scroll-margin-top:368px;min-height:calc(100svh - 348px)}
+}
+@media screen and (max-width:700px) and (max-height:500px){
+ .journey-stage{position:relative;top:0}
+ .journey-step{scroll-margin-top:108px;min-height:80svh}
+}
