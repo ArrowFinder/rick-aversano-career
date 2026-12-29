@@ -338,3 +338,14 @@ body>header.nav-collapsed nav a{padding:12px 4px}
 }
 
 .sidebar .client-mark .logo-rose-bowl{mix-blend-mode:normal;filter:brightness(0) saturate(100%) invert(29%) sepia(35%) saturate(1330%) hue-rotate(119deg) brightness(92%) contrast(91%)}
+
+/* Gentle chapter settling, without intercepting wheel or touch input. */
+@media screen and (prefers-reduced-motion:no-preference){
+ html.journey-scroll{scroll-snap-type:y proximity}
+ .journey-scroll .journey-step{scroll-snap-align:start;scroll-snap-stop:always}
+ .journey-scroll .journey-intro,.journey-scroll .journey-end,.journey-scroll .contact-rick{scroll-snap-align:start;scroll-snap-stop:normal;scroll-margin-top:108px}
+}
+@media screen and (max-width:700px){
+ .journey-scroll .journey-step{scroll-snap-stop:normal}
+}
+@media(prefers-reduced-motion:reduce){html.journey-scroll{scroll-snap-type:none}}
