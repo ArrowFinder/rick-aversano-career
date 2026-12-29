@@ -270,3 +270,6 @@ header,body[data-page=home] header{padding-right:165px}
 
 /* Absolute labels must anchor to the section, not the centered grid tracks. */
 @media(min-width:701px){.credential-strip .credential-label{grid-area:auto;justify-self:auto}}
+
+/* Preserve the requested two-line workplace heading. */
+.credential-strip .credential-label{white-space:nowrap}
