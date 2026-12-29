@@ -273,3 +273,5 @@ header,body[data-page=home] header{padding-right:165px}
 
 /* Preserve the requested two-line workplace heading. */
 .credential-strip .credential-label{white-space:nowrap}
+
+.through-copy>p+p{margin-top:18px}
