@@ -247,6 +247,9 @@ header,body[data-page=home] header{padding-right:165px}
 @media(prefers-reduced-motion:reduce){.ticker-art{transition:none}}
 
 /* Keep workplace identities together instead of stretching equal-width columns. */
-.credential-strip{grid-template-columns:220px repeat(3,max-content);justify-content:center;column-gap:clamp(32px,4vw,64px)}
-@media(max-width:1100px){.credential-strip{grid-template-columns:repeat(3,max-content);column-gap:48px}.credential-label{text-align:center}.credential-strip>div{justify-content:center}}
+.credential-strip{grid-template-columns:minmax(240px,1fr) repeat(3,max-content);justify-content:stretch;column-gap:clamp(32px,4vw,64px)}
+@media(max-width:1100px){.credential-strip{grid-template-columns:repeat(3,max-content);column-gap:48px}.credential-label{text-align:left}.credential-strip>div{justify-content:center}}
 @media(max-width:700px){.credential-strip{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:18px}.credential-strip>div{align-items:center;text-align:center}.credential-label{text-align:left}}
+
+/* Give the workplace heading a clear left-aligned anchor. */
+.credential-strip .credential-label{font-size:13px;font-weight:600;line-height:1.6;color:#374756;text-align:left}
