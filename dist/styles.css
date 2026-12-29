@@ -275,3 +275,8 @@ header,body[data-page=home] header{padding-right:165px}
 .credential-strip .credential-label{white-space:nowrap}
 
 .through-copy>p+p{margin-top:18px}
+
+/* CSC employer identity and Rose Bowl client context. */
+.chapter-hero.rose-bowl .logo-csc{height:90px;max-width:184px}
+.sidebar .client-mark{margin:20px 0}
+.sidebar .client-mark .logo-rose-bowl{height:85px;max-width:150px;mix-blend-mode:multiply}
