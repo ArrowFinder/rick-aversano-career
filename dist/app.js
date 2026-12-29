@@ -56,6 +56,6 @@ function closeNavigation(){siteHeader.classList.remove('menu-open');menuToggle.s
 menuToggle.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')!=='true';siteHeader.classList.toggle('menu-open',open);menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&siteHeader.classList.contains('menu-open')){closeNavigation();menuToggle.focus();}});
 document.addEventListener('click',e=>{if(!siteHeader.contains(e.target))closeNavigation();});
-matchMedia('(max-width:1100px)').addEventListener('change',closeNavigation);
+matchMedia('(max-width:900px)').addEventListener('change',closeNavigation);
 }
 initNavigation();
