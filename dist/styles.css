@@ -232,3 +232,12 @@ header,body[data-page=home] header{padding-right:165px}
 @media(max-width:1000px) and (min-width:701px){header nav{flex-wrap:wrap}}
 @media(max-width:700px){header,body[data-page=home] header{padding-right:24px}.resume-button{top:18px;right:12px;padding:10px 12px;font-size:12px}header .brand,body[data-page=home] header .brand{font-size:17px;gap:8px;padding-right:116px;min-height:48px}header .personal-mark{width:36px;height:42px;object-fit:contain}header nav{width:100%}}
 @media print{.resume-button{display:none!important}}
+
+/* Official full-color stadium mark; blend white source paper into the banner. */
+.ticker-logo img[src*="rose-bowl-color.png"]{width:100px;height:100px;max-width:none;max-height:none;object-fit:contain;clip-path:inset(23% 0 29% 0);mix-blend-mode:multiply;transform:translateY(3px)}
+@media(max-width:700px){.ticker-logo img[src*="rose-bowl-color.png"]{width:88px;height:88px}}
+
+/* Chronological workplace strip, with separate UCLA chapters. */
+.credential-strip{grid-template-columns:1.1fr repeat(4,1fr)}
+@media(max-width:1100px){.credential-strip{grid-template-columns:repeat(4,1fr)}.credential-label{grid-column:1/-1}}
+@media(max-width:700px){.credential-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.credential-strip>div{flex-direction:row;align-items:center;gap:12px}}

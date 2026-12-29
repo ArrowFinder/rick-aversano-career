@@ -1,0 +1,3 @@
+Official Rose Bowl Stadium full-color logo extracted without artwork changes from image object 5 of:
+https://cdn.rosebowlstadium.com/d27d4be370b04511af33d09f60c10fd9.pdf
+Converted from embedded CMYK image to RGB PNG. White paper blended at display time.
