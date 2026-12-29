@@ -15,7 +15,7 @@ for(const [page,route] of Object.entries(routes)){
  for(const file of scripts){
   let source=fs.readFileSync(path.join(root,file),'utf8');
   // Browser-only interaction initializers are checked separately in the browser.
-  if(file==='app.js')source=source.replace("if(page==='journey')initJourney();",'').replace("if(page==='home')initOverviewHero();",'');
+  if(file==='app.js')source=source.replace("if(page==='journey')initJourney();",'').replace("if(page==='home')initOverviewHero();",'').replace("initNavigation();",'');
   vm.runInContext(source,context,{filename:file});
  }
  assert.match(shell,/<html lang="en"/);
