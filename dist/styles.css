@@ -79,7 +79,7 @@ header .brand{display:inline-flex;align-items:center;gap:14px;flex-shrink:0;colo
 
 .partner-trigger img[alt="Robinhood"]{width:145px;max-height:90px;object-fit:contain}
 
-.journey-scene[data-scene=amgi-clickzero]{background:linear-gradient(145deg,#17362f,#7e9d61)}.journey-scene[data-scene=amgi-clickzero]>img{object-fit:contain;object-position:center bottom}.journey-rail{overflow-x:auto;grid-template-columns:repeat(9,minmax(62px,1fr))}.journey-rail a{min-width:0}.journey-rail a span:last-child{font-size:10px}
+.journey-scene[data-scene=amgi-clickzero]{background:linear-gradient(145deg,#17362f,#7e9d61)}.journey-scene[data-scene=amgi-clickzero]>img{object-fit:cover;object-position:35% center}.journey-rail{overflow-x:auto;grid-template-columns:repeat(9,minmax(62px,1fr))}.journey-rail a{min-width:0}.journey-rail a span:last-child{font-size:10px}
 
 .partner-trigger img[alt="Hollywood Bowl"],.partner-trigger img[alt="The Forum"],.partner-trigger img[alt="United Airlines"],.partner-trigger img[alt="Los Angeles Times"]{--mark-scale:1.7}.partner-trigger img[alt="Riddell"]{--mark-scale:1.45}
 
