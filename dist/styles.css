@@ -237,7 +237,7 @@ header,body[data-page=home] header{padding-right:165px}
 .partner-ticker{--logo-cap:36px;--word-scale:1}
 .ticker-set{gap:32px;padding-right:32px}
 .ticker-logo{flex:0 0 auto;width:auto;min-width:112px;height:60px;padding:10px 8px}
-.ticker-art{--logo-height:min(var(--logo-cap),calc(var(--word-width)*var(--word-scale)/var(--ratio)));display:block;position:relative;overflow:hidden;height:var(--logo-height);width:calc(var(--logo-height)*var(--ratio));flex:none;transition:transform .2s ease}
+.ticker-art{--logo-height:calc(min(var(--logo-cap),calc(var(--word-width)*var(--word-scale)/var(--ratio)))*var(--optical-scale,1));display:block;position:relative;overflow:hidden;height:var(--logo-height);width:calc(var(--logo-height)*var(--ratio));flex:none;transition:transform .2s ease}
 .partner-ticker .ticker-logo .ticker-art img{position:absolute;left:calc(var(--logo-height)*var(--x));top:calc(var(--logo-height)*var(--y));width:calc(var(--logo-height)*var(--w));height:calc(var(--logo-height)*var(--h));max-width:none;max-height:none;scale:1;transform:none;clip-path:none;object-fit:fill}
 .ticker-logo:hover .ticker-art,.ticker-logo:focus-visible .ticker-art{transform:scale(1.06)}
 .partner-ticker .ticker-logo img[src*="rose-bowl-color.png"]{mix-blend-mode:multiply}
@@ -245,3 +245,8 @@ header,body[data-page=home] header{padding-right:165px}
 @media(max-width:1100px){.credential-strip{grid-template-columns:repeat(3,1fr)}.credential-label{grid-column:1/-1}}
 @media(max-width:700px){.partner-ticker{--logo-cap:32px;--word-scale:.88}.ticker-set{gap:24px;padding-right:24px}.ticker-logo{min-width:100px;height:60px;padding:10px 6px}.credential-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.credential-strip>div{flex-direction:column;align-items:flex-start;gap:10px}}
 @media(prefers-reduced-motion:reduce){.ticker-art{transition:none}}
+
+/* Keep workplace identities together instead of stretching equal-width columns. */
+.credential-strip{grid-template-columns:220px repeat(3,max-content);justify-content:center;column-gap:clamp(32px,4vw,64px)}
+@media(max-width:1100px){.credential-strip{grid-template-columns:repeat(3,max-content);column-gap:48px}.credential-label{text-align:center}.credential-strip>div{justify-content:center}}
+@media(max-width:700px){.credential-strip{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:18px}.credential-strip>div{align-items:center;text-align:center}.credential-label{text-align:left}}
