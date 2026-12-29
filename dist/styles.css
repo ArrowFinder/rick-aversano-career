@@ -336,3 +336,5 @@ body>header.nav-collapsed nav a{padding:12px 4px}
  .journey-stage{position:relative;top:0}
  .journey-step{scroll-margin-top:108px;min-height:80svh}
 }
+
+.sidebar .client-mark .logo-rose-bowl{mix-blend-mode:normal;filter:brightness(0) saturate(100%) invert(29%) sepia(35%) saturate(1330%) hue-rotate(119deg) brightness(92%) contrast(91%)}
