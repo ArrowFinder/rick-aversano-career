@@ -320,3 +320,5 @@ body>header.nav-collapsed nav a{padding:12px 4px}
  body[data-page=journey],body[data-page=journey] header{background:var(--paper)}
  .intro-band,.venue-card,.credential-strip,.experience-feature,.partner-section,.operation-photos,.studio-workshop,.studio-audience,.editorial-home>.partner-ticker{background:var(--paper)}
 }
+
+.contact-rick{padding:28px max(6vw,24px);background:var(--paper);color:var(--ink);font-size:18px;font-weight:500}.contact-rick a{color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}.contact-rick a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
