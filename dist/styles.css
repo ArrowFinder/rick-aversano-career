@@ -267,3 +267,6 @@ header,body[data-page=home] header{padding-right:165px}
 .credential-strip .credential-label{left:8%}
 @media(min-width:701px) and (max-width:1300px){.credential-strip{padding-top:78px}.credential-strip .credential-label{position:absolute;top:24px;width:230px}}
 @media(max-width:700px){.selected-experience,.credential-strip{padding-inline:24px}.credential-strip .credential-label{position:static;width:auto}}
+
+/* Absolute labels must anchor to the section, not the centered grid tracks. */
+@media(min-width:701px){.credential-strip .credential-label{grid-area:auto;justify-self:auto}}
