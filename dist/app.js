@@ -56,6 +56,20 @@ function closeNavigation(){siteHeader.classList.remove('menu-open');menuToggle.s
 menuToggle.addEventListener('click',()=>{const open=menuToggle.getAttribute('aria-expanded')!=='true';siteHeader.classList.toggle('menu-open',open);menuToggle.setAttribute('aria-expanded',String(open));menuToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&siteHeader.classList.contains('menu-open')){closeNavigation();menuToggle.focus();}});
 document.addEventListener('click',e=>{if(!siteHeader.contains(e.target))closeNavigation();});
-matchMedia('(max-width:900px)').addEventListener('change',closeNavigation);
+function fitNavigation(){
+ const wasCollapsed=siteHeader.classList.contains('nav-collapsed');
+ siteHeader.classList.remove('nav-collapsed');
+ const style=getComputedStyle(siteHeader);
+ const brand=siteHeader.querySelector('.brand');
+ const nav=siteHeader.querySelector('nav');
+ const resume=siteHeader.querySelector('.resume-button');
+ const required=brand.getBoundingClientRect().width+nav.getBoundingClientRect().width+resume.getBoundingClientRect().width+2*parseFloat(style.columnGap)+parseFloat(style.paddingLeft)+parseFloat(style.paddingRight);
+ const collapsed=required>siteHeader.clientWidth;
+ siteHeader.classList.toggle('nav-collapsed',collapsed);
+ if(wasCollapsed!==collapsed)closeNavigation();
+}
+fitNavigation();
+new ResizeObserver(fitNavigation).observe(siteHeader);
+document.fonts.ready.then(fitNavigation);
 }
 initNavigation();
