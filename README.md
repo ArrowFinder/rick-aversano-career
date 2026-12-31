@@ -22,4 +22,6 @@ Narratives and responsibilities are adapted from Rick’s selected source, RA Re
 
 ## Hosting
 
+Live site: https://rlaops.com/ (www redirects to the primary domain). Dynadot DNS points to GitHub Pages.
+
 GitHub Actions publishes `dist` to GitHub Pages after each push to main. Enable Pages with GitHub Actions as the build source. Fonts use Google Fonts with local fallbacks. There are no analytics or tracking scripts.
