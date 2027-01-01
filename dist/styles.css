@@ -172,14 +172,14 @@ footer{flex-wrap:wrap;gap:8px 24px}
 .ticker-logo img[src*="assets/amgi.png"]{filter:brightness(0)}
 
 /* Personal through line: supporting photography, primary message. */
-.editorial-statement{grid-template-columns:minmax(180px,.8fr) minmax(0,2fr);align-items:start;gap:clamp(32px,5vw,80px)}
+.editorial-statement{grid-template-columns:minmax(220px,1fr) minmax(0,2fr);align-items:start;gap:clamp(32px,5vw,80px)}
 .through-visual .eyebrow{font-size:10px;color:#7e6a45;margin:8px 0 24px}
-.through-visual img{display:block;width:100%;max-width:270px;height:auto;border-radius:2px}
+.through-visual img{display:block;width:100%;max-width:340px;height:auto;border-radius:2px}
 .through-copy blockquote{margin:0 0 30px;padding:0 0 0 18px;border-left:2px solid #b49a68;max-width:540px}
 .through-copy blockquote p{font:italic 400 clamp(19px,1.6vw,24px)/1.5 'DM Serif Display',Georgia,serif;color:#53606b}
 .through-copy cite{display:block;margin-top:9px;font:600 10px/1.5 'DM Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#7e6a45}
 .editorial-home .through-copy h2{font-size:clamp(34px,3.2vw,52px);max-width:680px}
-@media(max-width:700px){.editorial-statement{display:flex;flex-direction:column;gap:28px}.through-copy{order:0}.through-visual{order:1}.through-visual img{max-width:210px}.through-visual .eyebrow{margin-top:0}.through-copy blockquote{margin-bottom:24px}}
+@media(max-width:700px){.editorial-statement{display:flex;flex-direction:column;gap:28px}.through-copy{order:0}.through-visual{order:1;width:100%}.through-visual img{width:100%;max-width:420px;margin-inline:auto}.through-visual .eyebrow{margin-top:0}.through-copy blockquote{margin-bottom:24px}}
 
 /* Name first, location and leadership line directly below. */
 .profile-copy h1{margin-top:0;margin-bottom:24px}
